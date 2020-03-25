@@ -4,37 +4,38 @@ Map *single-end* or *paired-end* reads of multiple samples in parallel using GNU
 
 ### Usage
 ```
-run.bwamem.sh -s samples.txt -r reference.fasta -e .trim1.fatstq.gz,.trim2.fastq.gz -T 10 -Q 10 -d /path/to/reads -t 4
+run.bwamem.sh -s samples.txt -r reference.fasta -e .trim1.fatstq.gz,.trim2.fastq.gz -T 10 -Q 10 -d /path/to/reads/folder -t 4
 ```
 
 
 ### Arguments
 #### Required
-```-s``` sample file with sample basename(s) (see Details)
+```-s``` file with sample basename(s) and no header (see Details).
+
+```-e``` string with read file extension (see Details). Use ```.fasta``` or ```.trim.fq.gz``` for a mapping using *single-end* reads, or ```.trim1.fastq,.trim2.fastq``` for a mapping using *paired-end* reads. Use a ```,``` to separate extensions of read pairs.
 
 ```-r``` FASTA file with reference sequences to map to.
 
-```-e``` sample file(s) extension(s). E.g. '.fasta' or '.trim.fq.gz' for a mapping using **single-end** reads or '.trim1.fastq,.trim2.fastq' for a mapping using **paired-end** reads. Use a ',' to separate extensions of read pairs.
 
 
 #### Optional
-```-T [10]``` bwa mem -T mapping quality parameter. Used to generate *.mapped.sorted.bam output.
+```-T [10]``` integer bwa mem ```-T``` mapping quality parameter. Used to generate *.mapped.sorted.bam output.
 
-```-Q [20]``` high-quality portion mapping parameter, must be >= -T. Defines the portion of reads considered to have mapped with high quality after mapping is completed. Used to generate *.mapped.Q${Q}.sorted.bam output.
+```-Q [20]``` integer high-quality portion mapping parameter, must be >= -T. Defines the portion of reads considered to have mapped with high quality after mapping is completed. Used to generate *.mapped.Q${Q}.sorted.bam output.
 
-```-d [pwd]``` /path/to/samples
+```-d [pwd]``` path to the folder containing reads of all samples (one or two files per sample).
 
-```-t [3]``` number of samples processed in parallel. Each job uses 5 CPU cores (```-t 5``` passed to each ```bwa mem``` job). Setting ```-t 4``` uses 20 CPU cores in total.
+```-t [3]``` integer number of samples processed in parallel. Each job uses 5 CPU cores (```-t 5``` passed to each ```bwa mem``` job). Setting ```-t 4``` uses 20 CPU cores in total.
 
 
 ### Details
-- the sample file (```-s``` option) contains the basenames of all samples to be mapped in parallel (one sample basename per row, no header). A basename of ```sample1.trim1.fastq.gz``` and ```sample1.trim2.fastq.gz``` would simply be ```sample1``` if the respective ```-e``` argument is set to ```.trim1.fastq.gz,.trim2.fastq.gz```
+- the sample file (```-s``` option) contains the basenames of all samples to be mapped in parallel. One row corresponds to the read(s) file name(s) without the file extension(s) (```-e``` option). For ```sample1.trim1.fastq.gz``` and ```sample1.trim2.fastq.gz``` located in the specified directory (```-d``` option), the basename would simply be ```sample1```, and the file extenstion string would simply be ```.trim1.fastq.gz,.trim2.fastq.gz```.
 
 
 ### Value
 - one output folder for each line in  ```samples.txt```
-- each folder will contain .bam, .mapped.sorted.bam(.bai), .mapped.Q${Q}.sorted.bam(.bai), .mapped.sorted.Q$
-{Q}.bam.html, .flagstats and .log files 
+- each folder will contain *.bam, *.mapped.sorted.bam(.bai), *.mapped.Q${Q}.sorted.bam(.bai), *.mapped.sorted.Q$
+{Q}.bam.html, *.flagstats and *.log files 
 
 
 ### Authors
