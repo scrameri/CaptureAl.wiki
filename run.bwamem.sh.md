@@ -3,15 +3,9 @@
 run.bwamem.sh -s samples.txt -r reference.fasta -e .trim1.fatstq.gz,.trim2.fastq.gz -T 10 -Q 10 -d /path/to/reads -t 4
 ```
 
-### Details
-- sample file (-s option) must contain the basenames of all samples to be mapped (basenames = filenames without file e
-xtensions, might be 'SH598_S16_L001')
-- sample file extensions (-e option) of files 'SH598_S16_L001.trim1.fastq.gz' and 'SH598_S16_L001.trim2.fastq.gz' migh
-t be '.trim1.fastq.gz,.trim2.fastq.gz'
--> just one name per sample for paired data (where the two files have the same basename, but different file extensio
-ns, see -e option)
-
 ### Required arguments
+```-s``` sample file (see Details)
+
 ```-r``` reference fasta file
 
 ```-e``` sample file(s) extension(s). E.g. '.fasta' or '.trim.fq.gz' [unpaired] or '.trim1.fastq,.trim2.fastq' [paired]. This will determine whether bwa-mem is run using paired or unpaired data. Use a ',' to separate extensions of read pairs.
@@ -25,6 +19,9 @@ ns, see -e option)
 
 ```-t [3]``` number of samples processed in parallel. Can be between 1 (uses 5 CPU cores in total) and 4 (uses 20 CPU core
 s in total)
+
+### Details
+- the sample file (```-s``` option) contains the basenames of all samples to be mapped in parallel (one sample basename per row, no header). A basename of ```sample1.trim1.fastq.gz``` and ```sample1.trim2.fastq.gz``` would simply be ```sample1``` if the respective ```-e``` argument is set to ```.trim1.fastq.gz,.trim2.fastq.gz```
 
 ### Value
 - one output folder for each line in  ```samples.txt```
