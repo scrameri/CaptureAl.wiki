@@ -4,16 +4,16 @@ run.bwamem.sh -s samples.txt -r reference.fasta -e .trim1.fatstq.gz,.trim2.fastq
 ```
 
 ### Required arguments
-```-s``` sample file (see Details)
+```-s``` sample file with sample basename(s) (see Details)
 
-```-r``` reference fasta file
+```-r``` FASTA file with reference sequences to map to.
 
-```-e``` sample file(s) extension(s). E.g. '.fasta' or '.trim.fq.gz' [unpaired] or '.trim1.fastq,.trim2.fastq' [paired]. This will determine whether bwa-mem is run using paired or unpaired data. Use a ',' to separate extensions of read pairs.
+```-e``` sample file(s) extension(s). E.g. '.fasta' or '.trim.fq.gz' for a mapping using **single-end** reads or '.trim1.fastq,.trim2.fastq' for a mapping using **paired-end** reads. Use a ',' to separate extensions of read pairs.
 
 ### Optional arguments
-```-T [10]``` bwa mem -T mapping quality parameter [quality of .mapped.sorted.bam output]
+```-T [10]``` bwa mem -T mapping quality parameter. Used to generate *.mapped.sorted.bam output.
 
-```-Q [20]``` high-quality portion mapping parameter, must be >= -T. Defines the portion of reads considered to have mapped with high quality [quality of .mapped.Q${Q}.sorted.bam]
+```-Q [20]``` high-quality portion mapping parameter, must be >= -T. Defines the portion of reads considered to have mapped with high quality after mapping is completed. Used to generate *.mapped.Q${Q}.sorted.bam output.
 
 ```-d [pwd]``` /path/to/samples
 
