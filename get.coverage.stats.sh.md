@@ -16,7 +16,7 @@ get.coverage.stats.sh -s samples.txt -Q 10 -t 8
 
 
 #### Optional
-```-t``` integer number of threads.
+```-t [8]``` integer number of threads.
 
 
 
