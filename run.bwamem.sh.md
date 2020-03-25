@@ -30,7 +30,8 @@ run.bwamem.sh -s samples.txt -r reference.fasta -e .trim1.fatstq.gz,.trim2.fastq
 
 ### Details
 - the sample file (```-s``` option) contains the basenames of all samples to be mapped in parallel. One row corresponds to the read(s) file name(s) without the file extension(s) (```-e``` option). For ```sample1.trim1.fastq.gz``` and ```sample1.trim2.fastq.gz``` located in the specified directory (```-d``` option), the basename would simply be ```sample1```, and the file extenstion string would simply be ```.trim1.fastq.gz,.trim2.fastq.gz```.
-
+- the script checks for ' ' and/or '|' characters in reference sequence names, which might cause troubles in downstream analyses. If such characters are found, a prompt pops up asking whether to replace these with '_'.
+- the script checks for existing output directories and asks whether to remove them or to exit the program.
 
 ### Value
 - one output folder for each line in  ```samples.txt```
