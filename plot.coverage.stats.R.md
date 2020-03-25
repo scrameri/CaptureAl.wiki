@@ -39,24 +39,30 @@ filter.visual.coverages.R mapfile.txt coverage.stats.txt reference.fasta <min.pr
                       mapped read in <min.ptaxa>*nsamples samples) [DEFAULT: 0.3]
 
 ##### region filtering criteria (mapping specificity)
-```min.len|NUM```     minimum length in .bam [DEFAULT: 500];
-```min.cov|NUM```     minimum coverage in .bam [DEFAULT: 10];
-```max.cov|NUM```     maximum coverage in .bam [DEFAULT: 1000];
-```min.ratio|NUM```   minimum alignment fraction [DEFAULT: 0.5];
+```min.len|NUM```     minimum length in .bam [DEFAULT: 500]
+
+```min.cov|NUM```     minimum coverage in .bam [DEFAULT: 10]
+
+```max.cov|NUM```     maximum coverage in .bam [DEFAULT: 1000]
+
+```min.ratio|NUM```   minimum alignment fraction [DEFAULT: 0.5]
+
 ```min.frac|NUM```    minimum fraction of samples conforming to the absolute filtering criteria 5-8
                       (i.e., regions must meet criteria 5-8 in (100*<min.frac>)% of considered samples,
                       separately for each considered group) [DEFAULT: 0.9]
 
 ### Details
-- lorem ipsum.
+- Heatmaps are produced for ALL, PASSED and FAILED regions.
 
 
 ### Value
-- lorem ipsum.
-
+- ```loci_kept-q10-200-8-1000-0.2-0.15.txt``` with regions that passed filters.
+- ```loci_rm-q10-200-8-1000-0.2-0.15.txt``` with regions that failed filters.
+- ```coverage_stats-q10-500-10-1000-0.5-0.1.log``` with filtering log.
+- ```coverage_stats-q10-500-10-1000-0.5-0.1.pdf``` with visualizations.
 
 ### Authors
-Simon Crameri (ETHZ) and Stefan Zoller (GDC)
+Simon Crameri (ETHZ)
 
 
 ### References
