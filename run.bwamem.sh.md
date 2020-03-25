@@ -4,7 +4,7 @@ Map *single-end* or *paired-end* reads of multiple samples in parallel using GNU
 
 ### Usage
 ```
-run.bwamem.sh -s samples.txt -r reference.fasta -e .trim1.fatstq.gz,.trim2.fastq.gz -T 10 -Q 10 -d /path/to/reads/folder -t 4
+run.bwamem.sh -s samples.txt -r reference.fasta -e .trim1.fatstq.gz,.trim2.fastq.gz -T 10 -Q 20 -d /path/to/readsfolder -t 4
 ```
 
 
