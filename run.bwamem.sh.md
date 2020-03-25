@@ -22,6 +22,7 @@ ns, see -e option)
 ```-Q [20]``` high-quality portion mapping parameter, must be >= -T. Defines the portion of reads considered to have mapped with high quality [quality of .mapped.Q${Q}.sorted.bam]
 
 ```-d [pwd]``` /path/to/samples
+
 ```-t [3]``` number of samples processed in parallel. Can be between 1 (uses 5 CPU cores in total) and 4 (uses 20 CPU core
 s in total)
 
