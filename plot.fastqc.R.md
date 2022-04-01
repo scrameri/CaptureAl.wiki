@@ -1,5 +1,5 @@
 ## Description
-... 
+Create a PDF file summarizing FASTQC output for a batch of samples.
 
 ## Usage
 ```
