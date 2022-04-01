@@ -1,10 +1,23 @@
-**Usage**
+## Description
+Filter samples and loci (target regions) with poor sequence data, taking taxon groups into account and using filtering thresholds informed by comprehensive visualizations.
+
+## Usage
 ```
 filter.visual.coverages.sh -s <file> -t <file> -r <file> -a <numeric fraction> -b <numeric fraction> -c <positive integer> \
                            -d <positive integer> -e <positive integer> -f <numeric fraction> -p <numeric fraction>
 ```
 
-**Arguments**
+## Dependencies
+```
+# R packages:
+ggplot2
+ape
+grid
+VennDiagramm
+tidyr
+```
+
+## Arguments
 ```
 # Required
 -s         Path to samples file. Header and tab-separation expected.
@@ -52,15 +65,23 @@ filter.visual.coverages.sh -s <file> -t <file> -r <file> -a <numeric fraction> -
 
            # ...that need to be met in a specified *fraction* of samples in each considered taxon group:
 - p  [0.9]  minimum fraction of samples in each taxon group that need to pass filters c-f in order to keep a region
-
 ```
 
-**Depends on**
+## Details
+The function can be executed several times using different threshold combinations. The output files will be different depending on the choice of filtering thresholds.
+
+## Value
+The following five files are produced each time the function is executed:
 ```
-# R packages:
-ggplot2
-ape
-grid
-VennDiagramm
-tidyr
+- coverage_stats.Q10-taxa-0.2.txt                        List of kept samples.
+- coverage_stats.Q10-regions-0.2-0.7-1-8-1000-0-0.7.txt  List of kept target regions.
+- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.txt          Coverage statistics merged with taxon groups and further statistics.
+- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.pdf          Visualizations.
+- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.log          Log file documenting the chosen parameters and their effects.
+```
+
+## Examples
+```
+filter.visual.coverages.sh -s samples.mapfile.txt -t coverage_stats.txt -r reference.fasta \
+                           -a 0.2 -b 0.4 -c 1 -d 8 -e 1000 -f 0 -p 0.4
 ```
