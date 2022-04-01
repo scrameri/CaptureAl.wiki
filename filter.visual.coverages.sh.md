@@ -55,18 +55,19 @@ tidyr
 
 
 # Optional [DEFAULT]
-           # The first two filters take absolute thresholds and aim to remove poorly sequenced samples or regions:
+           # Absolute thresholds to remove poorly sequenced samples or regions:
 - a  [0.3] minimum fraction of regions with at least one mapped read in a sample (filters samples)
 - b  [0.3] minimum fraction of samples with at least one mapped read in a region (filters target regions)
  
-           # The next four filters take thresholds...
+           # Relative thresholds...
 - c  [500] minimum BWA-MEM alignment length
 - d   [10] minimum average coverage in the aligned region
 - e [1000] maximum average coverage in the aligned region
 - f  [0.5] minimum alignment fraction (BWA-MEM alignment length divided by target region length)
 
            # ...that need to be met in a specified *fraction* of samples in each considered taxon group:
-- p  [0.9]  minimum fraction of samples in each taxon group that need to pass filters c-f in order to keep a region
+- p  [0.9]  minimum fraction of samples in each taxon group that need to pass filters c-f in order to
+           keep a region
 ```
 
 ## Details
