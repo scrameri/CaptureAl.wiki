@@ -1,5 +1,5 @@
 ## Description
-Assemble in parallel using dipSPAdes (Sofanova et al. 2015), SPAdes (Bankevich et al. 2012) and GNU parallel (Tange 2011).
+Assemble in parallel using [dipSPAdes](https://cab.spbu.ru/files/release3.11.1/dipspades_manual.html) (Sofanova et al. 2015), SPAdes (Bankevich et al. 2012) and GNU parallel (Tange 2011).
 
 ## Usage
 ```
