@@ -1,5 +1,5 @@
 ## Description
-Create a PDF file summarizing FASTQC output for a batch of samples.
+Create a PDF file summarizing [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) output for a batch of samples.
 
 ## Usage
 ```
