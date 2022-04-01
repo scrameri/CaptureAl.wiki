@@ -3,8 +3,9 @@ Filter samples and loci (target regions) with poor sequence data, taking taxon g
 
 ## Usage
 ```
-filter.visual.coverages.sh -s <file> -t <file> -r <file> -a <numeric fraction> -b <numeric fraction> -c <positive integer> \
-                           -d <positive integer> -e <positive integer> -f <numeric fraction> -p <numeric fraction>
+filter.visual.coverages.sh -s <file> -t <file> -r <file> -a <numeric fraction> -b <numeric fraction> \
+                           -c <positive integer> -d <positive integer> -e <positive integer> \
+                           -f <numeric fraction> -p <numeric fraction>
 ```
 
 ## Dependencies
@@ -22,34 +23,35 @@ tidyr
 # Required
 -s         Path to samples file. Header and tab-separation expected.
           
-           Sample IDs must be in the FIRST column. These must match (a subset of) sample names in the mapping 
-           stats passed via -t.
+           Sample IDs must be in the FIRST column. These must match (a subset of) sample names in
+           the mapping stats passed via -t.
           
            Group IDs can be specified in the SECOND column (if not specified, all 
            samples are assumed to constitute one group).
           
-           The group ID is used to apply region filtering criteria 4-9 within all considered groups, to determine regions
-           passing the filtering criteria in all groups.
+           The group ID is used to apply region filtering criteria 4-9 within all considered groups,
+           to determine regions passing the filtering criteria in all groups.
           
-           Samples that do not belong to any specified group (second column empty or 'NA') will be displayed in summary
-           plots but will not be considerd during region filtering. 
+           Samples that do not belong to any specified group (second column empty or 'NA') will be 
+           displayed in summary plots but will not be considerd during region filtering. 
           
            Additional columns are ignored.
           
           
 -t         Path to coverage statistics. Header and tab-separation expected.
 
-           Sample IDs must be in the FIRST column. Coverage statistics must be in the following columns as defined in
-           filter.visual.coverages.R.
+           Sample IDs must be in the FIRST column. Coverage statistics must be in the following 
+           columns as defined in filter.visual.coverages.R.
           
-           Only coverage statistics of samples passed via -s will be used. A Warning or Stop is issued if there
-           are mismatches.
+           Only coverage statistics of samples passed via -s will be used. A Warning or Stop 
+           is issued if there are mismatches.
           
 
--r         Path to region reference sequences. FASTA format expected. Used to correlate alignment stats with 
-           reference sequence lengths and GC content.
+-r         Path to region reference sequences. FASTA format expected. Used to correlate alignment 
+           stats with reference sequence lengths and GC content.
           
-           Only target regions passed via -t will be considered. A Warning or Stop is issued if there are mismatches.
+           Only target regions passed via -t will be considered. A Warning or Stop is issued 
+           if there are mismatches.
 
 
 # Optional [DEFAULT]
@@ -75,9 +77,11 @@ The following five files are produced each time the function is executed:
 ```
 - coverage_stats.Q10-taxa-0.2.txt                        List of kept samples.
 - coverage_stats.Q10-regions-0.2-0.7-1-8-1000-0-0.7.txt  List of kept target regions.
-- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.txt          Coverage statistics merged with taxon groups and further statistics.
+- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.txt          Coverage statistics merged with taxon groups
+                                                         and further statistics.
 - coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.pdf          Visualizations.
-- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.log          Log file documenting the chosen parameters and their effects.
+- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.log          Log file documenting the chosen parameters
+                                                         and their effects.
 ```
 
 ## Examples
