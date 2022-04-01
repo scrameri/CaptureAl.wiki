@@ -30,9 +30,6 @@ None
 - An output directoryy `fastqc` with the results for all samples.
 
 
-```
-- 
-```
 
 ## Examples
 ```
