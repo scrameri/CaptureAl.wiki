@@ -1,5 +1,5 @@
 ## Description
-Map *single-end* or *paired-end* reads of a batch of samples in parallel using *bwa mem* (Li 2013), *samtools* (Li *et al.* 2009) and *GNU parallel* (Tange 2011).
+Map *single-end* or *paired-end* reads of a batch of samples in parallel using [BWA MEM](http://bio-bwa.sourceforge.net/bwa.shtml) (Li 2013), *samtools* (Li *et al.* 2009) and *GNU parallel* (Tange 2011).
 
 
 ## Usage
