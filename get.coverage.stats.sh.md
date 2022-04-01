@@ -50,4 +50,3 @@ Simon Crameri (ETHZ) and Stefan Zoller (GDC)
 
 ## References
 - GNU parallel
-- BWA
