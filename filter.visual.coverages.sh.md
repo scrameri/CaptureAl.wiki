@@ -74,15 +74,15 @@ tidyr
 The function can be executed several times using different threshold combinations. The output files will be different depending on the choice of filtering thresholds.
 
 ## Value
-The following five files are produced each time the function is executed:
+The following five files are produced each time the function is executed (assuming `coverage_stats.Q10.txt` was passed via the `-t` option, and assuming default filters):
 ```
-- coverage_stats.Q10-taxa-0.2.txt                        List of kept samples.
-- coverage_stats.Q10-regions-0.2-0.7-1-8-1000-0-0.7.txt  List of kept target regions.
-- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.txt          Coverage statistics merged with taxon groups
-                                                         and further statistics.
-- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.pdf          Visualizations.
-- coverage_stats.Q10-0.2-0.7-1-8-1000-0-0.7.log          Log file documenting the chosen parameters
-                                                         and their effects.
+- coverage_stats.Q10-taxa-0.3.txt                          List of kept samples.
+- coverage_stats.Q10-regions-0.2-0.7-1-8-1000-0.5-0.9.txt  List of kept target regions.
+- coverage_stats.Q10-0.3-0.3-500-10-1000-0.5-0.9.txt       Coverage statistics merged with taxon groups
+                                                           and further statistics.
+- coverage_stats.Q10-0.3-0.3-500-10-1000-0.5-0.9.pdf       Visualizations.
+- coverage_stats.Q10-0.3-0.3-500-10-1000-0.5-0.9.log       Log file documenting the chosen parameters
+                                                           and their effects.
 ```
 
 ## Examples
