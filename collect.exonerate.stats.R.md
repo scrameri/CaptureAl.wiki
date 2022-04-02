@@ -47,29 +47,29 @@ Three tab-separated files:
 
 - loci_ranges.txt
 ```
-ID          Sample identifier.
-query       Contig identifier.
-qstart      Contig position in alignment start.
-qend        Contig position in alignment end.
-target      Target region identifier.
-tstart      Target position in alignment start.
-tend        Target position in alignment end.
-score       Raw exonerate alignment score.
-o1 - o20    20 columns with overlap information.
-locid       target.ID
-qaln        Alignment length in query.
-taln        Alignment length in target.
-score.norm  Normalized exonerate alignment score (raw exonerate alignment score / taln).
-ok          1 = alignment PASS ; 0 = alignment FAIL.
-order       Contig order, relative to target alignment starting position.
-start       Sequence (8 nt) at contig start.
-end         Sequence (8 nt) at contig end.
-qlen        Contig length.
-start2      Sequence (8 nt) at contig start of combined contig.
-end2        Sequence (8 nt) at contig end of combined contig.
-qlen2       Length of combined contig.
-spacer      Distance (bp) between two contigs.
-dir         Directionality. 1 = same directionality ; -1 = reverse complement.
+- ID          Sample identifier.
+- query       Contig identifier.
+- qstart      Contig position in alignment start.
+- qend        Contig position in alignment end.
+- target      Target region identifier.
+- tstart      Target position in alignment start.
+- tend        Target position in alignment end.
+- score       Raw exonerate alignment score.
+- o1 - o20    20 columns with overlap information.
+- locid       target.ID
+- qaln        Alignment length in query.
+- taln        Alignment length in target.
+- score.norm  Normalized exonerate alignment score (raw exonerate alignment score / taln).
+- ok          1 = alignment PASS ; 0 = alignment FAIL.
+- order       Contig order, relative to target alignment starting position.
+- start       Sequence (8 nt) at contig start.
+- end         Sequence (8 nt) at contig end.
+- qlen        Contig length.
+- start2      Sequence (8 nt) at contig start of combined contig.
+- end2        Sequence (8 nt) at contig end of combined contig.
+- qlen2       Length of combined contig.
+- spacer      Distance (bp) between two contigs.
+- dir         Directionality. 1 = same directionality ; -1 = reverse complement.
 ```
 
 - loci_contignumbers.txt
