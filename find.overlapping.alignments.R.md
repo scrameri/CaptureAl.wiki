@@ -1,5 +1,5 @@
 ## Description
-Identify alignments with physical overlap based on [BLAST+](https://scicomp.ethz.ch/public/manual/BLAST/BLAST.pdf) hits among alignment consensus sequences.
+Identify target regions with physical overlap based on [BLAST+](https://scicomp.ethz.ch/public/manual/BLAST/BLAST.pdf) hits among alignment consensus sequences.
 
 ## Usage
 ```
