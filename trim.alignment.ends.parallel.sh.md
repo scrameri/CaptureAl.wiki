@@ -49,9 +49,9 @@ where ${c} is the completeness parameter and ${n} is the nucleotide diversity pa
 ## Examples
 ```
 # no visualization
-trim.alignment.ends.parallel.sh -s mapfile.dalbergia.txt -d mafft.63.2396 -c 0.5 -n 0.25 -t 20
+trim.alignment.ends.parallel.sh -s mapfile.txt -d mafft.63.2396 -c 0.5 -n 0.25 -t 20
 
 # with visualization
-trim.alignment.ends.parallel.sh -s mapfile.dalbergia.txt -d mafft.63.2396 -c 0.5 -n 0.25 -t 20 -v
+trim.alignment.ends.parallel.sh -s mapfile.txt -d mafft.63.2396 -c 0.5 -n 0.25 -t 20 -v
 ```
 
