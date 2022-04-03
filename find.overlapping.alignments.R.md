@@ -48,7 +48,8 @@ A file `*.list`, listing overlapping target regions to be merged.
 
 ## Examples
 ```
-# identify consensus sequence (alignment) overlaps assuming that these two sequences are on the same linkage group (01):
+## identify consensus sequence (alignment) overlaps assuming that these two sequences are 
+## on the same linkage group (01):
 # '>NC_033804.1_LG_01_10292880_10292979_ID_658.merged'
 # '>NC_033804.1_LG_01_12382290_12382509_ID_1154'
 
