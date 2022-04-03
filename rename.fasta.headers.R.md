@@ -17,12 +17,12 @@ rename.fasta.headers.R <file> <string> <BOOLEAN> <BOOLEAN>
 # Required
 1) <file|CHR>:               Path to .fasta file.
 2) <pattern1|CHR|BOOLEAN>:   1st regex pattern to globally replace with ''. 
-                             All, not only the first, will be replaced.
-                             If FALSE ('FALSE', 'F', 'false', 'f', 'False'), no replacement is done.
+                             All matching substrings, not only the first, will be replaced.
+                             If FALSE ('FALSE', 'F', 'false', 'f', 'False'), no pattern replacement is done.
                         
 3) <pattern2|CHR|BOOLEAN>:   2nd regex pattern to globally replace with ''.
-                             All, not only the first, will be replaced.
-                             If FALSE ('FALSE', 'F', 'false', 'f', 'False'), no replacement is done.
+                             All matching substrings, not only the first, will be replaced.
+                             If FALSE ('FALSE', 'F', 'false', 'f', 'False'), no pattern replacement is done.
 4) <splitchar|CHR|BOOLEAN>:  Split character. Only the string to the left of the split will be retained.
                              Can be multi-character.
                              If FALSE ('FALSE', 'F', 'false', 'f', 'False'), no string splitting is done.
