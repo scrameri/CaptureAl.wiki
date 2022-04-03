@@ -24,13 +24,15 @@ get.overlap.consensus.R
 
 # Optional
 -m  ['localpair']  Alignment model. Passed on to mafft.
--x  ['']           Prefix of sequence name in input file (-l option) but missing in multifasta sequence names.
--y  ['']           Suffix of sequence name in input file (-l option) but missing in multifasta sequence names.
--t  [4]            Number of parallel threads.
+-x  ['']           Prefix of sequence name in target region name file (-l option),
+                   but missing in sequence names of multifasta files (-c option).
+-y  ['']           Suffix of sequence name in target region name file (-l option),
+                   but missing in sequence names of multifasta files (-c option).
+-t  [4]            Number of alignments processed in parallel.
 ```
 
 ## Details
-
+If two target regions overlap, the alignment of all contigs will contain two rows per sample. These are collapsed to a single row (i.e., supercontig) with gap characters (`-`) in between. If two contigs of the same individual overlap with mismatches, then the contig's allele that is more frequent at that alignment site is used.
 
 ## Value
 This script creates an output directory of the form 'mafft.overlapping.${N}', where `${N}` is the number of overlapping alignments passed with `-l`.
