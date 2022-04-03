@@ -28,8 +28,10 @@ A BLAST+ database is created from the FASTA file, and the same sequences are use
 
 The BLAST+ results are filtered to retain only hits between pairs of DIFFERENT sequences, and only ONE out of two reciprocal hits.
 
+
 ## Value
-A `*.blast.filtered` file containing the filtered BLAST+ results. 
+A `*.vs.self.blast` file containing the BLAST+ results.
+A `*.vs.self.blast.filtered` file containing the filtered BLAST+ results. 
 
 ## Examples
 ```
