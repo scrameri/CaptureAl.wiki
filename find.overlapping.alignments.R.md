@@ -38,7 +38,7 @@ find.overlapping.alignments.R <file> <BOOLEAN> <string> <string> \
 
 
 ## Details
-Arguments 3) - 7) are used to only consider hits between alignment ends located on the same genomic region (LG = linkage group). The genomic region is determined from the target region name. If such information is missing, argument 5) needs to be set to `FALSE`.
+Arguments 2) - 7) are used to only consider hits between alignment ends located on the same genomic region (LG = linkage group). The genomic region is determined from the target region name. If such information is missing, argument 2) needs to be set to `FALSE`.
 
 ## Value
 A file `*.overlap`, detailling the overlaps between target regions.
