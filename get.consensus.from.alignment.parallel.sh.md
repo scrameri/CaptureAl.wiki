@@ -3,8 +3,9 @@ Generate a FASTA file with a consensus sequence representing an alignment, for a
 
 ## Usage
 ```
-get.consensus.from.alignment.parallel.sh -s <file> -d <directory> -m <positive integer> \
-                                         -b <positive numeric> -t <positive integer> -gnv
+get.consensus.from.alignment.parallel.sh -s <file> -d <directory> -m <positive integer> -b <positive numeric> \
+                                         -a <string> -z <string> -o <directory> \
+                                         -w -h -t <positive integer> -gnv <flags>
 ```
 
 ## Dependencies
