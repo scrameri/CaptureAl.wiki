@@ -3,7 +3,8 @@ Generate a FASTA file with a consensus sequence representing an alignment, for a
 
 ## Usage
 ```
-get.consensus.from.alignment.parallel.sh -s <file> -d <directory> -m <positive integer> -b <positive numeric> \
+get.consensus.from.alignment.parallel.sh -s <file> -d <directory> \
+                                         -m <positive integer> -b <positive numeric> \
                                          -a <string> -z <string> -o <directory> \
                                          -w -h -t <positive integer> -gnv <flags>
 ```
@@ -24,9 +25,10 @@ ape
 -d                  Path to directory with alignments.
 
 # Optional
--m   [0.05]         Minimum allele frequency to call a IUPAC ambiguity. Interpreted as 'minimum allele count' if >1.
--b    [0.5]         Minimum base frequency to return a consensus (major allele or IUPAC ambiguity) instead of a gap.
-                    Interpreted as 'minimum base count' if >1.
+-m   [0.05]         Minimum allele frequency to call a IUPAC ambiguity.
+                    Interpreted as 'minimum allele count' if >1.
+-b    [0.5]         Minimum base frequency to return a consensus (major allele or IUPAC ambiguity)
+                    instead of a gap. Interpreted as 'minimum base count' if >1.
 -g  [false]         FLAG, if turned on, then '-' characters will be ignored during consensus calculation.
 -n  [false]         FLAG, if turned on, then 'N' characters will be ignored during consensus calculation.
 -a  [false]         Prefix in consensus sequence name. If no prefix is desired, use 'FALSE' instead of ''.
