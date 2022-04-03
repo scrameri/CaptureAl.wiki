@@ -59,12 +59,12 @@ where ${c} is the completeness parameter and ${n} is the conservation parameter.
 ## Examples
 ```
 # no visualization
-trim.alignments.parallel.sh -s mapfile.dalbergia.txt -d mafft.63.2396.c0.5.n0.25 -c 0.4 -z 20 -S 1 -n 0.5 -t 20
+trim.alignments.parallel.sh -s mapfile.txt -d mafft.63.2396.c0.5.n0.25 -c 0.4 -z 20 -S 1 -n 0.5 -t 20
 
 # with visualization
-trim.alignments.parallel.sh -s mapfile.dalbergia.txt -d mafft.63.2396.c0.5.n0.25 -c 0.4 -z 20 -S 1 -n 0.5 -t 20 -v
+trim.alignments.parallel.sh -s mapfile.txt -d mafft.63.2396.c0.5.n0.25 -c 0.4 -z 20 -S 1 -n 0.5 -t 20 -v
 
 # with visualization and internal trimming
-trim.alignments.parallel.sh -s mapfile.dalbergia.txt -d mafft.63.2396.c0.5.n0.25 -c 0.4 -z 20 -S 1 -n 0.5 -t 20 -iv
+trim.alignments.parallel.sh -s mapfile.txt -d mafft.63.2396.c0.5.n0.25 -c 0.4 -z 20 -S 1 -n 0.5 -t 20 -iv
 ```
 
